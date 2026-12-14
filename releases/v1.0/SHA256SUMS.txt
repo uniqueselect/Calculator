@@ -1,0 +1,3 @@
+127386c1541ea69e0d7ffb3264cd49cac9fd9bd2a7c9f435a3714b77d9b98e93  Unique-Select-Calculator-v1.0.apk
+75d5bd9b68b791cdc505c4174a6796bc45412ccd6263b2f4d5105b19184219a0  Unique-Select-Calculator-v1.0.apk.idsig
+6f2ac0d5eb02a6bb3eb058b01274521335001f4512a80b0847a07a532848e4c6  Unique-Select-Calculator-v1.0-source.zip

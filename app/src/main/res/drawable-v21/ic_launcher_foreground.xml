@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.72"
+        android:scaleY="0.72">
+        <!-- Calculator body -->
+        <path
+            android:fillColor="#FF7847"
+            android:pathData="M24,14h60c5.5,0 10,4.5 10,10v60c0,5.5 -4.5,10 -10,10H24c-5.5,0 -10,-4.5 -10,-10V24c0,-5.5 4.5,-10 10,-10z" />
+        <!-- Display window -->
+        <path
+            android:fillColor="#141822"
+            android:pathData="M26,24h56c2.2,0 4,1.8 4,4v12c0,2.2 -1.8,4 -4,4H26c-2.2,0 -4,-1.8 -4,-4V28c0,-2.2 1.8,-4 4,-4z" />
+        <!-- Top row of 3 keys -->
+        <path
+            android:fillColor="#141822"
+            android:pathData="M26,52h14c2.2,0 4,1.8 4,4v8c0,2.2 -1.8,4 -4,4H26c-2.2,0 -4,-1.8 -4,-4v-8c0,-2.2 1.8,-4 4,-4z" />
+        <path
+            android:fillColor="#141822"
+            android:pathData="M47,52h14c2.2,0 4,1.8 4,4v8c0,2.2 -1.8,4 -4,4H47c-2.2,0 -4,-1.8 -4,-4v-8c0,-2.2 1.8,-4 4,-4z" />
+        <path
+            android:fillColor="#141822"
+            android:pathData="M68,52h14c2.2,0 4,1.8 4,4v8c0,2.2 -1.8,4 -4,4H68c-2.2,0 -4,-1.8 -4,-4v-8c0,-2.2 1.8,-4 4,-4z" />
+        <!-- Bottom row of 2 keys + wide equals key -->
+        <path
+            android:fillColor="#141822"
+            android:pathData="M26,72h14c2.2,0 4,1.8 4,4v8c0,2.2 -1.8,4 -4,4H26c-2.2,0 -4,-1.8 -4,-4v-8c0,-2.2 1.8,-4 4,-4z" />
+        <path
+            android:fillColor="#141822"
+            android:pathData="M47,72h14c2.2,0 4,1.8 4,4v8c0,2.2 -1.8,4 -4,4H47c-2.2,0 -4,-1.8 -4,-4v-8c0,-2.2 1.8,-4 4,-4z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M68,72h14c2.2,0 4,1.8 4,4v8c0,2.2 -1.8,4 -4,4H68c-2.2,0 -4,-1.8 -4,-4v-8c0,-2.2 1.8,-4 4,-4z" />
+    </group>
+</vector>
